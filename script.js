@@ -163,7 +163,9 @@ function cardHTML(p) {
 
   const ofertaBadge = p.cat === 'ofertas' ? `<span class="oferta-badge">Oferta</span>` : '';
 
-  const action = qty > 0
+  const action = p.sinStock
+    ? `<button type="button" class="add-btn" disabled>Sin stock</button>`
+    : qty > 0
     ? `<div class="qty-control" role="group" aria-label="Cantidad de ${p.name}">
          <button type="button" data-id="${cartKey}" data-d="-1" aria-label="Quitar una unidad de ${p.name}">−</button>
          <span class="qty" aria-live="polite">${qty}</span>
@@ -204,8 +206,8 @@ function cardHTML(p) {
   }
 
   return `
-    <li class="card">
-      ${ofertaBadge}
+    <li class="card${p.sinStock ? ' sin-stock' : ''}">
+      ${p.sinStock ? `<span class="oferta-badge sin-stock-badge">Sin stock</span>` : ofertaBadge}
       ${visual}
       <h3>${p.name}</h3>
       <span class="unit">por ${unit}</span>
