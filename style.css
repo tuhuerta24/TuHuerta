@@ -304,6 +304,15 @@ img, svg { display: block; }
 }
 .add-btn:hover { background: var(--green); color: var(--white); }
 
+/* Producto "Sin stock" (sinStock: true en products-data.js): sigue a la
+   vista pero apagado y sin botón para agregar. */
+.card.sin-stock .card-img, .card.sin-stock .emoji { filter: grayscale(1); opacity: .55; }
+.card.sin-stock .add-btn, .card.sin-stock .add-btn:hover {
+  background: #eee; color: #777; border-color: #ccc; cursor: not-allowed;
+}
+.sin-stock-badge { background: #6b6b6b; }
+.sin-stock-badge::after { border-color: #444 transparent transparent transparent; }
+
 .qty-control {
   display: flex; align-items: center; justify-content: space-between;
   width: 100%; background: var(--green); border-radius: 999px;
