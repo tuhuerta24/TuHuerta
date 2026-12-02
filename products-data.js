@@ -29,7 +29,7 @@ const DEFAULT_PRODUCTS = [
   { id: 'manzana-pl', image: 'assets/p-manzana-pl.jpg',      emoji: '🍎', name: 'Manzana Pink Lady',  cat: 'frutas', unit: 'kg',     price: 135 },
   { id: 'naranja', image: 'assets/p-naranja.jpg',         emoji: '🍊', name: 'Naranja',            cat: 'frutas', unit: 'kg',     price: 59 },
   { id: 'limon', image: 'assets/p-limon.jpg',           emoji: '🍋', name: 'Limón',              cat: 'frutas', unit: 'kg',     price: 69 },
-  { id: 'mandarina', image: 'assets/p-mandarina.jpg',       emoji: '🍊', name: 'Mandarina',          cat: 'frutas', unit: 'kg',     price: 69 },
+  { id: 'mandarina', image: 'assets/p-mandarina.jpg',       emoji: '🍊', name: 'Mandarina',          cat: 'frutas', unit: 'kg',     price: 69, sinStock: true },
   { id: 'palta', image: 'assets/p-palta.jpg',           emoji: '🥑', name: 'Palta',              cat: 'frutas', unit: 'c/u',    price: 59 },
   { id: 'pera', image: 'assets/p-pera.jpg',            emoji: '🍐', name: 'Pera',               cat: 'frutas', unit: 'kg',     price: 169 },
   { id: 'durazno', image: 'assets/p-durazno.jpg',      emoji: '🍑', name: 'Durazno',            cat: 'frutas', unit: 'kg',     price: 149 },
@@ -108,7 +108,7 @@ const DEFAULT_PRODUCTS = [
   { id: 'oferta-espinaca', image: 'assets/p-espinaca.jpg',             emoji: '🥬', name: 'Espinaca',          cat: 'ofertas', unit: '2 atados',  price: 125, parentId: 'espinaca', parentQty: 2 },
   { id: 'oferta-cebolla', image: 'assets/p-cebolla.jpg',              emoji: '🧅', name: 'Cebolla',           cat: 'ofertas', unit: '2 kg',      price: 199, parentId: 'cebolla', parentQty: 2 },
   { id: 'oferta-huevos', image: 'assets/p-huevo-maple.jpg',           emoji: '🥚', name: 'Huevos',            cat: 'ofertas', unit: '2 maples',  price: 499, parentId: 'huevo-especial', parentQty: 2 },
-  { id: 'oferta-mandarina', image: 'assets/p-mandarina.jpg',           emoji: '🍊', name: 'Mandarina',         cat: 'ofertas', unit: '2 kg',      price: 120, parentId: 'mandarina', parentQty: 2 },
+  { id: 'oferta-mandarina', image: 'assets/p-mandarina.jpg',           emoji: '🍊', name: 'Mandarina',         cat: 'ofertas', unit: '2 kg',      price: 120, parentId: 'mandarina', parentQty: 2, sinStock: true },
   { id: 'oferta-naranja', image: 'assets/p-naranja.jpg',              emoji: '🍊', name: 'Naranja',           cat: 'ofertas', unit: '3 kg',      price: 149, parentId: 'naranja', parentQty: 3 },
   { id: 'oferta-manzana-roja', image: 'assets/p-manzana-roja.jpg',        emoji: '🍎', name: 'Manzana Roja',      cat: 'ofertas', unit: '2 kg',      price: 249, parentId: 'manzana-roja', parentQty: 2 },
   { id: 'oferta-manzana-verde', image: 'assets/p-manzana-verde.jpg',       emoji: '🍏', name: 'Manzana Verde',     cat: 'ofertas', unit: '2 kg',      price: 249, parentId: 'manzana-verde', parentQty: 2 },
@@ -153,17 +153,17 @@ const DEFAULT_PRODUCTS = [
   {
     id: 'canasta-esencial', name: 'Canasta Esencial', cat: 'canastas',
     unit: 'caja', price: 1190, image: 'assets/p-canasta-esencial.jpg',
-    desc: 'Incluye: 1 ajo · 1k banana · ½k boniato · 1 calabacín · ½k cebolla · 15 huevos especiales · rúcula · acelga · ½k limón · 1k naranja · 1k papa · 1k mandarina · 1k manzana red · ½k tomate · ½k zanahoria. Envío gratis.',
+    desc: 'Incluye: 1 ajo · 1k banana · ½k boniato · 1 calabacín · ½k cebolla · 15 huevos especiales · rúcula · acelga · ½k limón · 1k naranja · 1k papa · ½k durazno · 1k manzana red · ½k tomate · ½k zanahoria. Envío gratis.',
   },
   {
     id: 'canasta-inteligente', name: 'Canasta Inteligente', cat: 'canastas',
     unit: 'caja', price: 990, image: 'assets/p-canasta-inteligente.jpg',
-    desc: 'Incluye: 1 ajo · brócoli · 1k banana · 1k boniato · 1k cebolla · lechuga · 1k naranja · 1k mandarina · 1k manzana · ½k morrón · 1k papa · ½k zanahoria · calabacín · 2 atados de espinaca · rúcula. Envío gratis.',
+    desc: 'Incluye: 1 ajo · brócoli · 1k banana · 1k boniato · 1k cebolla · lechuga · 1k naranja · ½k durazno · 1k manzana · ½k morrón · 1k papa · ½k zanahoria · calabacín · 2 atados de espinaca · rúcula. Envío gratis.',
   },
   {
     id: 'canasta-familiar', name: 'Canasta Familiar', cat: 'canastas',
     unit: 'caja', price: 1590, image: 'assets/p-canasta-familiar.jpg',
-    desc: 'Incluye: 2 acelgas · 2k banana · 1k boniato · 1 calabacín · 1k cebolla · 1 lechuga crespa · ½k limón · 1k naranja · 1k manzana roja premium · ½k manzana verde premium · ½k morrón · 1k papa rosada premium · 1k tomate · 6 puerros · ½k zanahoria · ½k zapallito · 1k mandarina. Envío gratis.',
+    desc: 'Incluye: 2 acelgas · 2k banana · 1k boniato · 1 calabacín · 1k cebolla · 1 lechuga crespa · ½k limón · 1k naranja · 1k manzana roja premium · ½k manzana verde premium · ½k morrón · 1k papa rosada premium · 1k tomate · 6 puerros · ½k zanahoria · ½k zapallito · ½k durazno. Envío gratis.',
   },
 
   // ---- Otros (hierbas, miel, quesos) ----
@@ -338,7 +338,7 @@ const PRODUCTS_DATA_VERSION = 4;
 // comparamos esta fecha contra la de los cambios guardados en el navegador y usamos
 // la más reciente (ver loadProducts). El panel de admin regenera este valor al
 // descargar el archivo — no lo edites a mano.
-const DEFAULT_PRODUCTS_UPDATED_AT = '2026-11-15T15:30:00.000Z';
+const DEFAULT_PRODUCTS_UPDATED_AT = '2026-12-02T21:30:00.000Z';
 
 // Devuelve un timestamp comparable (número). Ante fechas inválidas, 0.
 function _productsTime(iso) {
