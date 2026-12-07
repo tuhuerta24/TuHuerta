@@ -31,10 +31,10 @@ const DEFAULT_PRODUCTS = [
   { id: 'limon', image: 'assets/p-limon.jpg',           emoji: '🍋', name: 'Limón',              cat: 'frutas', unit: 'kg',     price: 69 },
   { id: 'mandarina', image: 'assets/p-mandarina.jpg',       emoji: '🍊', name: 'Mandarina',          cat: 'frutas', unit: 'kg',     price: 69, sinStock: true },
   { id: 'palta', image: 'assets/p-palta.jpg',           emoji: '🥑', name: 'Palta',              cat: 'frutas', unit: 'c/u',    price: 59 },
-  { id: 'pera', image: 'assets/p-pera.jpg',            emoji: '🍐', name: 'Pera',               cat: 'frutas', unit: 'kg',     price: 169 },
+  { id: 'pera', image: 'assets/p-pera.jpg',            emoji: '🍐', name: 'Pera',               cat: 'frutas', unit: 'kg',     price: 169, sinStock: true },
   { id: 'durazno', image: 'assets/p-durazno.jpg',      emoji: '🍑', name: 'Durazno',            cat: 'frutas', unit: 'kg',     price: 149 },
   { id: 'pelon', image: 'assets/p-pelon2.jpg', emoji: '🍑', name: 'Pelón', cat: 'frutas', unit: 'kg', price: 149 },
-  { id: 'ciruela-blue-oxi-dream', image: 'assets/p-ciruela-blue-oxi-dream.jpg', emoji: '🍑', name: 'Ciruela Blue Oxi Dream', cat: 'frutas', unit: '1/2 kg', price: 0 },
+  { id: 'ciruela-blue-oxi-dream', image: 'assets/p-ciruela-blue-oxi-dream.jpg', emoji: '🍑', name: 'Ciruela Blue Oxi Dream', cat: 'frutas', unit: '1/2 kg', price: 169, sinStock: true },
   { id: 'pomelo', image: 'assets/p-pomelo.jpg',          emoji: '🍈', name: 'Pomelo Rosado',      cat: 'frutas', unit: 'kg',     price: 139 },
   { id: 'kiwi', image: 'assets/p-kiwi.jpg',            emoji: '🥝', name: 'Kiwi',               cat: 'frutas', unit: '1/2 kg', price: 160 },
   { id: 'lima', image: 'assets/p-lima.jpg',            emoji: '🍋', name: 'Lima',               cat: 'frutas', unit: '1/2 kg', price: 110 },
@@ -51,8 +51,8 @@ const DEFAULT_PRODUCTS = [
   { id: 'castana-caju-sal', image: 'assets/p-castana-caju-sal2.jpg', emoji: '🌰', name: 'Castaña de Cajú Tostada con Sal', cat: 'frutos-secos', unit: '100 g', price: 109 },
   { id: 'pasas-uva', image: 'assets/p-pasas-uva.jpg', emoji: '🍇', name: 'Pasas de Uva', cat: 'frutos-secos', unit: '100 g', price: 34 },
   { id: 'semillas-zapallo', image: 'assets/p-semillas-zapallo.jpg', emoji: '🎃', name: 'Semillas de Zapallo', cat: 'frutos-secos', unit: '100 g', price: 75 },
-  { id: 'melon', image: 'assets/p-melon.jpg',           emoji: '🍈', name: 'Melón',              cat: 'frutas', unit: 'kg',     price: 229 },
-  { id: 'uva', image: 'assets/p-uva.jpg',             emoji: '🍇', name: 'Uva Blanca sin Semilla', cat: 'frutas', unit: 'kg',     price: 399 },
+  { id: 'melon', image: 'assets/p-melon.jpg',           emoji: '🍈', name: 'Melón',              cat: 'frutas', unit: 'kg',     price: 99 },
+  { id: 'uva', image: 'assets/p-uva.jpg',             emoji: '🍇', name: 'Uva Blanca sin Semilla', cat: 'frutas', unit: 'kg',     price: 399, sinStock: true },
 
   // ---- Verduras ----
   { id: 'ajo', image: 'assets/p-ajo.jpg',              emoji: '🧄', name: 'Ajo',               cat: 'verduras', unit: 'c/u',    price: 40 },
