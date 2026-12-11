@@ -36,7 +36,7 @@ const DEFAULT_PRODUCTS = [
   { id: 'pelon', image: 'assets/p-pelon2.jpg', emoji: '🍑', name: 'Pelón', cat: 'frutas', unit: 'kg', price: 149 },
   { id: 'ciruela-blue-oxi-dream', image: 'assets/p-ciruela-blue-oxi-dream.jpg', emoji: '🍑', name: 'Ciruela Blue Oxi Dream', cat: 'frutas', unit: '1/2 kg', price: 169, sinStock: true },
   { id: 'pomelo', image: 'assets/p-pomelo.jpg',          emoji: '🍈', name: 'Pomelo Rosado',      cat: 'frutas', unit: 'kg',     price: 139 },
-  { id: 'kiwi', image: 'assets/p-kiwi.jpg',            emoji: '🥝', name: 'Kiwi',               cat: 'frutas', unit: '1/2 kg', price: 160 },
+  { id: 'kiwi', image: 'assets/p-kiwi.jpg',            emoji: '🥝', name: 'Kiwi',               cat: 'frutas', unit: 'kg',     price: 399 },
   { id: 'lima', image: 'assets/p-lima.jpg',            emoji: '🍋', name: 'Lima',               cat: 'frutas', unit: '1/2 kg', price: 110 },
   { id: 'anana', image: 'assets/p-anana.jpg',           emoji: '🍍', name: 'Ananá',              cat: 'frutas', unit: 'c/u',    price: 219 },
   { id: 'frutilla', image: 'assets/p-frutilla.jpg',        emoji: '🍓', name: 'Frutilla',           cat: 'frutas', unit: 'kg',     price: 390 },
@@ -52,7 +52,7 @@ const DEFAULT_PRODUCTS = [
   { id: 'pasas-uva', image: 'assets/p-pasas-uva.jpg', emoji: '🍇', name: 'Pasas de Uva', cat: 'frutos-secos', unit: '100 g', price: 34 },
   { id: 'semillas-zapallo', image: 'assets/p-semillas-zapallo.jpg', emoji: '🎃', name: 'Semillas de Zapallo', cat: 'frutos-secos', unit: '100 g', price: 75 },
   { id: 'melon', image: 'assets/p-melon.jpg',           emoji: '🍈', name: 'Melón',              cat: 'frutas', unit: 'kg',     price: 99 },
-  { id: 'uva', image: 'assets/p-uva.jpg',             emoji: '🍇', name: 'Uva Blanca sin Semilla', cat: 'frutas', unit: 'kg',     price: 399, sinStock: true },
+  { id: 'uva', image: 'assets/p-uva.jpg',             emoji: '🍇', name: 'Uva Violeta', cat: 'frutas', unit: 'kg',     price: 399 },
 
   // ---- Verduras ----
   { id: 'ajo', image: 'assets/p-ajo.jpg',              emoji: '🧄', name: 'Ajo',               cat: 'verduras', unit: 'c/u',    price: 40 },
