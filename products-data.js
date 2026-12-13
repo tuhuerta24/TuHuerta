@@ -51,6 +51,7 @@ const DEFAULT_PRODUCTS = [
   { id: 'castana-caju-sal', image: 'assets/p-castana-caju-sal2.jpg', emoji: '🌰', name: 'Castaña de Cajú Tostada con Sal', cat: 'frutos-secos', unit: '100 g', price: 109 },
   { id: 'pasas-uva', image: 'assets/p-pasas-uva.jpg', emoji: '🍇', name: 'Pasas de Uva', cat: 'frutos-secos', unit: '100 g', price: 34 },
   { id: 'semillas-zapallo', image: 'assets/p-semillas-zapallo.jpg', emoji: '🎃', name: 'Semillas de Zapallo', cat: 'frutos-secos', unit: '100 g', price: 75 },
+  { id: 'avellanas', image: 'assets/p-avellanas.jpg', emoji: '🌰', name: 'Avellanas', cat: 'frutos-secos', unit: '100 g', price: 139 },
   { id: 'melon', image: 'assets/p-melon.jpg',           emoji: '🍈', name: 'Melón',              cat: 'frutas', unit: 'kg',     price: 99 },
   { id: 'uva', image: 'assets/p-uva.jpg',             emoji: '🍇', name: 'Uva Violeta sin Semilla', cat: 'frutas', unit: 'kg',     price: 399 },
 
@@ -323,6 +324,7 @@ const DEFAULT_PRODUCTS = [
   { id: 'sal-ajo', image: 'assets/p-sal-ajo.jpg',          emoji: '🧂', name: 'Sal con Ajo',                       cat: 'sal-marina', unit: '180 g', price: 330 },
   { id: 'sal-ahumada', image: 'assets/p-sal-ahumada.jpg',      emoji: '🧂', name: 'Sal Ahumada Ancestral',             cat: 'sal-marina', unit: '150 g', price: 410 },
   { id: 'sal-oro', image: 'assets/p-sal-oro.jpg',          emoji: '🧂', name: 'Sal de Oro',                        cat: 'sal-marina', unit: '150 g', price: 359 },
+  { id: 'sal-rosa-sesamo', image: 'assets/p-sal-rosa-sesamo.jpg', emoji: '🧂', name: 'Sal Rosa del Himalaya con Sésamo', cat: 'sal-marina', unit: '500 g', price: 229 },
 ];
 /* @DEFAULT_PRODUCTS:end */
 
@@ -338,7 +340,7 @@ const PRODUCTS_DATA_VERSION = 4;
 // comparamos esta fecha contra la de los cambios guardados en el navegador y usamos
 // la más reciente (ver loadProducts). El panel de admin regenera este valor al
 // descargar el archivo — no lo edites a mano.
-const DEFAULT_PRODUCTS_UPDATED_AT = '2026-12-02T21:30:00.000Z';
+const DEFAULT_PRODUCTS_UPDATED_AT = '2026-12-13T22:50:00.000Z';
 
 // Devuelve un timestamp comparable (número). Ante fechas inválidas, 0.
 function _productsTime(iso) {
