@@ -52,7 +52,7 @@ const DEFAULT_PRODUCTS = [
   { id: 'pasas-uva', image: 'assets/p-pasas-uva.jpg', emoji: '🍇', name: 'Pasas de Uva', cat: 'frutos-secos', unit: '100 g', price: 34 },
   { id: 'semillas-zapallo', image: 'assets/p-semillas-zapallo.jpg', emoji: '🎃', name: 'Semillas de Zapallo', cat: 'frutos-secos', unit: '100 g', price: 75 },
   { id: 'avellanas', image: 'assets/p-avellanas.jpg', emoji: '🌰', name: 'Avellanas', cat: 'frutos-secos', unit: '100 g', price: 139 },
-  { id: 'melon', image: 'assets/p-melon.jpg',           emoji: '🍈', name: 'Melón',              cat: 'frutas', unit: 'kg',     price: 99 },
+  { id: 'melon', image: 'assets/p-melon.jpg',           emoji: '🍈', name: 'Melón',              cat: 'frutas', unit: 'kg',     price: 135 },
   { id: 'uva', image: 'assets/p-uva.jpg',             emoji: '🍇', name: 'Uva Violeta sin Semilla', cat: 'frutas', unit: 'kg',     price: 399 },
 
   // ---- Verduras ----
